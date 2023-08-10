@@ -1,0 +1,19 @@
+name: "sharded-slab"
+description: "A lock-free concurrent slab."
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://crates.io/crates/sharded-slab"
+  }
+  url {
+    type: ARCHIVE
+    value: "https://static.crates.io/crates/sharded-slab/sharded-slab-0.1.4.crate"
+  }
+  version: "0.1.4"
+  license_type: NOTICE
+  last_upgrade_date {
+    year: 2023
+    month: 7
+    day: 28
+  }
+}
